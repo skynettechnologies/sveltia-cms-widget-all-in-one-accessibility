@@ -1,0 +1,50 @@
+{
+    "name": "sveltia-cms-widget-all-in-one-accessibility",
+    "version": "1.0.0",
+    "description": "Website accessibility widget for improving WCAG 2.0, 2.1, 2.2 and ADA, EAA compliance!",
+    "main": "dist/main.js",
+    "keywords": [
+        "netlify-cms-widget",
+        "sveltia-cms-widget",
+        "netlify-cms",
+        "sveltia-cms",
+        "all-in-one-accessibility",
+        "accessibility",
+        "wcag",
+        "ada",
+        "eaa",
+        "a11y",
+        "widget"
+    ],
+    "repository": {
+        "url": "https://github.com/skynettechnologies/sveltia-cms-widget-all-in-one-accessibility.git",
+        "type": "git"
+    },
+    "homepage": "https://github.com/skynettechnologies/sveltia-cms-widget-all-in-one-accessibility",
+    "author": "Skynet Technologies USA LLC <developer3@skynettechnologies.com>",
+    "license": "MIT",
+    "devDependencies": {
+        "@rollup/plugin-replace": "^5.0.2",
+        "@vitejs/plugin-react": "^4.0.4",
+        "react": "^19.1.0",
+        "react-dom": "^19.1.0",
+        "react-bootstrap": "^2.10.10",
+        "vite": "^4.4.9",
+        "vite-plugin-css-injected-by-js": "^3.3.0"
+    },
+    "dependencies": {
+        "prop-types": "^15.8.1",
+        "rollup-plugin-copy": "^3.4.0"
+    },
+    "peerDependencies": {
+        "react": "^19.1.0"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "NODE_ENV=production vite build",
+        "preview": "vite preview"
+    }
+}
